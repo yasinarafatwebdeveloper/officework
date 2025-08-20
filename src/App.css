@@ -1,0 +1,10 @@
+.parallax-bg {
+  background-image: url('/images/img.jpg'); /* যেকোনো ছবির path দিতে পারো */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: brightness(0.7) contrast(1.2);
+}
+
+
